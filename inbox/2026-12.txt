@@ -5,7 +5,7 @@
 # Skipped: London Drugs 16.21 Nov 30 — Greycor expense, Tanisha reimbursing by e-transfer (don't log the e-transfer)
 # Maple Prime 56.63 Dec 6 = perfume he's returning — keep until the refund actually comes in, then delete the line
 # Dec 4–6 were still pending; may repost with new dates
-# IGA = Launch & Coffee from Nov 2026 on (Danial, Dec 6)
+# IGA and Nesters Market = Launch & Coffee from Nov 2026 on (Danial, Dec 6)
 2026-11-14 | McDonald's | 16.86 | Launch & Coffee
 2026-11-14 | Living Room Lounge | 39.90 | Leisure
 2026-11-14 | Vapester Smoke Shop | 3.90 | Smoke & Alcohol
@@ -41,9 +41,9 @@
 2026-11-22 | Google One | 30.23 | Bills
 2026-11-22 | Netflix | 8.95 | Bills
 2026-11-22 | Perfecto Cafe | 13.95 | Launch & Coffee
-2026-11-23 | Nesters Market | 6.81 | Groceries
+2026-11-23 | Nesters Market | 6.81 | Launch & Coffee
 2026-11-23 | Tim Hortons | 2.32 | Launch & Coffee
-2026-11-24 | Nesters Market | 9.22 | Groceries
+2026-11-24 | Nesters Market | 9.22 | Launch & Coffee
 2026-11-24 | Tim Hortons | 7.25 | Launch & Coffee
 2026-11-24 | Apple.com/Bill | 19.03 | Bills
 2026-11-25 | Tim Hortons | 10.59 | Launch & Coffee
@@ -58,7 +58,7 @@
 2026-11-27 | IGA | 8.80 | Launch & Coffee
 2026-11-28 | A&W | 18.50 | Launch & Coffee
 2026-11-28 | Coastal Ford Burnaby (cap) | 25.94 | Shopping
-2026-11-28 | Nesters Market | 7.34 | Groceries
+2026-11-28 | Nesters Market | 7.34 | Launch & Coffee
 2026-11-29 | Costco Business Centre | 31.49 | Groceries
 2026-11-29 | Tim Hortons | 9.37 | Launch & Coffee
 2026-11-29 | Winners | 33.59 | Shopping
@@ -78,8 +78,8 @@
 2026-12-03 | Tim Hortons | 7.35 | Launch & Coffee
 2026-12-03 | Tim Hortons | 2.32 | Launch & Coffee
 2026-12-03 | IGA | 10.16 | Launch & Coffee
-2026-12-04 | Nesters Market | 15.19 | Groceries
-2026-12-04 | Nesters Market | 10.79 | Groceries
+2026-12-04 | Nesters Market | 15.19 | Launch & Coffee
+2026-12-04 | Nesters Market | 10.79 | Launch & Coffee
 2026-12-05 | A&W | 9.82 | Launch & Coffee
 2026-12-06 | Perfecto Cafe | 10.40 | Launch & Coffee
 2026-12-06 | Perfecto Cafe | 8.51 | Launch & Coffee
