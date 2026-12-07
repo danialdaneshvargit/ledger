@@ -5,6 +5,7 @@
 # Skipped: London Drugs 16.21 Nov 30 — Greycor expense, Tanisha reimbursing by e-transfer (don't log the e-transfer)
 # Skipped: Maple Prime 56.63 Dec 6 — perfume, being returned (don't log the refund)
 # Dec 4–6 were still pending; may repost with new dates
+# IGA = Launch & Coffee from this file on (Danial, Dec 6)
 2026-11-14 | McDonald's | 16.86 | Launch & Coffee
 2026-11-14 | Living Room Lounge | 39.90 | Leisure
 2026-11-14 | Vapester Smoke Shop | 3.90 | Smoke & Alcohol
@@ -47,14 +48,14 @@
 2026-11-24 | Apple.com/Bill | 19.03 | Bills
 2026-11-25 | Tim Hortons | 10.59 | Launch & Coffee
 2026-11-25 | 420 Cannabis (Langley) | 6.05 | Smoke & Alcohol
-2026-11-25 | IGA | 8.06 | Groceries
+2026-11-25 | IGA | 8.06 | Launch & Coffee
 2026-11-26 | Real Canadian Superstore | 22.61 | Groceries
 2026-11-26 | Tim Hortons | 9.37 | Launch & Coffee
 2026-11-26 | Tim Hortons | 2.32 | Launch & Coffee
 2026-11-27 | A&W | 2.94 | Launch & Coffee
 2026-11-27 | A&W | 2.73 | Launch & Coffee
 2026-11-27 | 420 Cannabis (Langley) | 6.72 | Smoke & Alcohol
-2026-11-27 | IGA | 8.80 | Groceries
+2026-11-27 | IGA | 8.80 | Launch & Coffee
 2026-11-28 | A&W | 18.50 | Launch & Coffee
 2026-11-28 | Coastal Ford Burnaby (cap) | 25.94 | Shopping
 2026-11-28 | Nesters Market | 7.34 | Groceries
@@ -66,17 +67,17 @@
 2026-11-30 | Tim Hortons | 9.67 | Launch & Coffee
 2026-11-30 | Tim Hortons | 8.19 | Launch & Coffee
 2026-12-01 | Tim Hortons | 5.78 | Launch & Coffee
-2026-12-01 | IGA | 11.53 | Groceries
-2026-12-01 | IGA | 5.58 | Groceries
+2026-12-01 | IGA | 11.53 | Launch & Coffee
+2026-12-01 | IGA | 5.58 | Launch & Coffee
 2026-12-02 | A&W | 5.66 | Launch & Coffee
 2026-12-02 | Tim Hortons | 2.32 | Launch & Coffee
-2026-12-02 | IGA | 9.64 | Groceries
+2026-12-02 | IGA | 9.64 | Launch & Coffee
 2026-12-02 | Costco | 4.77 | Launch & Coffee
 2026-12-02 | Apple.com/Bill | 4.47 | Bills
 2026-12-02 | Apple.com/Bill | 31.36 | Bills
 2026-12-03 | Tim Hortons | 7.35 | Launch & Coffee
 2026-12-03 | Tim Hortons | 2.32 | Launch & Coffee
-2026-12-03 | IGA | 10.16 | Groceries
+2026-12-03 | IGA | 10.16 | Launch & Coffee
 2026-12-04 | Nesters Market | 15.19 | Groceries
 2026-12-04 | Nesters Market | 10.79 | Groceries
 2026-12-05 | A&W | 9.82 | Launch & Coffee
