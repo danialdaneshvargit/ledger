@@ -93,6 +93,7 @@
 # RBC chequing Nov 13 – Dec 5 (pasted Dec 6). Nov 9 truck, Nov 9 +25 and Nov 12 −35 were already in 2026-11.txt.
 # Not counted: own-account e-transfers in (Nov 17 1000, Nov 24 1550, Nov 26 2000, Dec 2 1000); card payments Nov 23 700 + Nov 24 1561.81; Nov 20 +111.52 Greycor = Home Depot refund
 # TD loan truck payments Nov 23 + Nov 25 (342.82 each) bounced NSF and were returned — not counted
+# TD told Danial they'll take 2 truck payments on Mon Dec 7 instead — log both when they post (Vehicle, 342.82 each)
 # Still to sort with Danial: Fairstone 859.52 (Nov 17), Fairstone 1436.00 (Nov 26), ATM cash deposit 1500.00 (Nov 30)
 2026-11-23 | Papa John's | 28.86 | Launch & Coffee
 2026-11-24 | RBC NSF fee | 10.00 | Bills
