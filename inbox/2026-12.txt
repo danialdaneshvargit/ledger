@@ -3,9 +3,9 @@
 # Skipped: card payments Nov 21 700.00 + Nov 23 1561.81; Instacart/Costco 0.26 credit Nov 17
 # Skipped: Home Depot 111.52 Nov 13 — refunded by e-transfer to debit (don't log the refund)
 # Skipped: London Drugs 16.21 Nov 30 — Greycor expense, Tanisha reimbursing by e-transfer (don't log the e-transfer)
-# Skipped: Maple Prime 56.63 Dec 6 — perfume, being returned (don't log the refund)
+# Maple Prime 56.63 Dec 6 = perfume he's returning — keep until the refund actually comes in, then delete the line
 # Dec 4–6 were still pending; may repost with new dates
-# IGA = Launch & Coffee from this file on (Danial, Dec 6)
+# IGA = Launch & Coffee from Nov 2026 on (Danial, Dec 6)
 2026-11-14 | McDonald's | 16.86 | Launch & Coffee
 2026-11-14 | Living Room Lounge | 39.90 | Leisure
 2026-11-14 | Vapester Smoke Shop | 3.90 | Smoke & Alcohol
@@ -86,6 +86,7 @@
 2026-12-06 | PayByPhone parking | 1.05 | Transport
 2026-12-06 | PayByPhone parking | 1.30 | Transport
 2026-12-06 | PayByPhone parking | 2.30 | Transport
+2026-12-06 | Maple Prime (perfume — returning) | 56.63 | Shopping
 2026-12-06 | Fresh Donair | 3.50 | Launch & Coffee
 2026-12-06 | Local Pizza | 13.37 | Launch & Coffee
 2026-12-06 | Tim Hortons | 10.49 | Launch & Coffee
